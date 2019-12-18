@@ -1,0 +1,1 @@
+La única constante en desarrollo de software es **el cambio**
